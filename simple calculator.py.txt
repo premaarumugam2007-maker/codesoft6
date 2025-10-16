@@ -1,0 +1,29 @@
+#ENTER A INPUT FROM THE USER
+print("SIMPLE CALCULATOR")
+NUMBER1=float(input("Enter a number1: "))
+NUMBER2=float(input("Enter a number2: "))
+#ENTER A operator
+OPERATOR=input("Enter a operator: ")
+if(OPERATOR == "+"):
+            print("ADDITION OF TWO NUMBERS:",NUMBER1+NUMBER2)
+elif(OPERATOR == "+"):
+            print("SUBTRATION OF TWO NUMBERS:",NUMBER1-NUMBER2)
+elif(OPERATOR == "*"):
+            print("MULTIPLICATION OF TWO NUMBERS:",NUMBER1*NUMBER2)
+elif(OPERATOR == "/"):
+  if(NUMBER2!=0):
+            print("DIVISION OF TWO NUMBERS:",NUMBER1/NUMBER2)
+  else:
+           print("ERROR: CANNOT DIVIDE BY ZERO")
+elif(OPERATOR == "%"):
+    if(NUMBER2!=0):
+            print("MODULUS OF TWO NUMBERS:",NUMBER1%NUMBER2)
+    else:
+           print("ERROR: CANNOT MODULUS BY ZERO")      
+elif(OPERATOR == "**"):
+            print("POWER OF TWO NUMBERS:",NUMBER1**NUMBER2)
+else:
+            print("INVALID OPERATOR")
+    
+    
+

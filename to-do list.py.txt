@@ -1,0 +1,36 @@
+#simple TO-DO LIST
+tasks=[]
+while True:
+    print("\n TO-DO LIST ")
+    print("1. ADD TASK ")
+    print("2. VIEW TASK ")
+    print("3. DELETE TASK ")
+    print("4. UPDATE TASK ")
+    print("5. EXIT ")
+
+    choice=input("Enter your choice: ")
+    #add to do list
+    if choice == "1":
+        task=input("Enter task: ")
+        tasks.append(task)
+    #view to do list
+    elif choice == "2":
+        for i,t in enumerate(tasks,start=1):
+            print(i,t)
+    #delete to do list
+    elif choice == "3":
+        num=int(input("Enter task number to delete: "))
+        if 0<num<=len(tasks):
+            tasks.pop(num-1)
+    #update to do list
+    elif choice == "4":
+        num=int(input("Enter task number to update: "))
+        if 0<num<=len(tasks): 
+            tasks[num -1]=input("Enter new task: ")
+    #exit to do list
+    elif choice == "5":
+        break
+    else:
+        print("Invalid choice!")
+        
+          
